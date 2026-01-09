@@ -1,4 +1,7 @@
+yolo_model_finetune.ipynb
+
 # Byte-compiled / optimized / DLL files
+
 __pycache__/
 *.py[codz]
 *$py.class
